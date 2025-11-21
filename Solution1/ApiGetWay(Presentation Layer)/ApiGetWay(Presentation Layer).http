@@ -1,0 +1,6 @@
+@ApiGetWay_Presentation_Layer__HostAddress = http://localhost:5209
+
+GET {{ApiGetWay_Presentation_Layer__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
